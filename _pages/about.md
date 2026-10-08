@@ -153,9 +153,10 @@ Du, Y., **Zhang, X.***, Leonori, M., Balatti, P., Jin, J., Wang, Q., & Ajoudani,
 
 Teaching & Supervision
 ======
-- Introduction to Programming (Lab Sessions)
+- Introduction to Programming (Module Coordinator)
 - Programmable Logic Controller (Module Coordinator)
-- Co-supervised PhD students: Hao Zhou, Zhihui Xue, Lei Liu 
+- Supervised PhD Students at UoP: Bingyu Ke
+- Co-supervised PhD students at SIA: Hao Zhou, Zhihui Xue, Lei Liu 
 
 Funding & Projects
 ======
