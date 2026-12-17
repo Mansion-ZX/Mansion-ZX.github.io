@@ -53,7 +53,7 @@ Robotic Grasping & Manipulation
     <td style="vertical-align: top; padding-left: 10px; border: none;">
       <ul>
       <li>This paper reviews a full mission spectrum ofprobe‐based small‐body missions to analyze the current status and core technologies, tracing from flyby detection to orbital observation, impact detection, in‐situ sampling and analysis, and sample‐return missions.</li>
-      <li>The state-of-the-art robotic sampling and onboard autonomy technologies are investigated in this review.</li>
+      <li>The state-of-the-art robotic sampling and onboard autonomy technologies, including robotic sampler design, autonomous touchdown, and compliant interaction, are investigated in this review.</li>
       <li>The mainstream microgravity simulation technologies for testing robotic samplers on the ground are investigated in this review.</li>
       </ul>
     </td>
