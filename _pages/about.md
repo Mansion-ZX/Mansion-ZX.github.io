@@ -48,7 +48,7 @@ Robotic Grasping & Manipulation
 <table border="0" style="border-collapse: collapse; border: none;">
   <tr>
     <td style="width: 50%; border: none;">
-      <img src="/images/CR.jpg" alt="描述" width="100%">
+      <img src="/images/JFR.jpg" alt="描述" width="100%">
     </td>
     <td style="vertical-align: top; padding-left: 10px; border: none;">
       <ul>
