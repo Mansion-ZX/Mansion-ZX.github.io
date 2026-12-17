@@ -39,11 +39,27 @@ Selected Research
 =====
 My research journey began with **Robotic Grasping** since my PhD research topic was about planning and control of space robots for grasping cooperative or non-cooperative objects. Then, I moved on to **Manipulation**, targeting robotic sampling (in space), polishing, and assembly, where the force interaction is the key point. In the first three years after I graduated with my PhD, I worked as a Project Manager/Leader in an industrial project --- [*Robotic Transformation of a Long-Boom Hydraulic Crane for Autonomous Transporting Heavy Loads*].
 
-I started working on wearable robots in the Human-Robot Interaction domain after I worked at IIT. 
-<!--Currently, I am focusing on my NARF project at UoP: Human–Robot Collaboration via Sensorimotor Integration between a Wearable Interface and a Supernumerary Robotic Arm.-->
+I started working on wearable robots in the Human-Robot Interaction domain after I worked at IIT. I have completed my NARF project at UoP: Human–Robot Collaboration via Sensorimotor Integration between a Wearable Interface and a Supernumerary Robotic Arm.
 
 Robotic Grasping & Manipulation 
 ------
+**Zhang, X.**, Zhou, H., Zhou, D. & Ju, Z. (2026). [*From Flybys to Sample Return: A Review of Space Probes and Robotic Sampling Technologies for Small Bodies*](https://onlinelibrary.wiley.com/doi/full/10.1002/rob.70246). Journal of Field Robotics, 43, 4475-4514.
+
+<table border="0" style="border-collapse: collapse; border: none;">
+  <tr>
+    <td style="width: 50%; border: none;">
+      <img src="/images/CR.jpg" alt="描述" width="100%">
+    </td>
+    <td style="vertical-align: top; padding-left: 10px; border: none;">
+      <ul>
+      <li>The full mission spectrum of probe-based small-body missions is investigated in this review.</li>
+      <li>The state-of-the-art robotic sampling and onboard autonomy technologies are investigated in this review.</li>
+      <li>The mainstream microgravity simulation technologies for testing robotic samplers on the ground are investigated in this review.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+---
 **Zhang, X.*** , Zhou, H., & Liu, J. (2025). [*VBMGS: A Vision-Based Multistep Grasping Strategy for a Long-Boom Hydraulic Robot System with Structural Flexibility*](https://link.springer.com/article/10.1007/s41693-025-00171-z). Construction Robotics, 9(29), 1-23. Supplementary video, [**click here!**](https://www.youtube.com/watch?v=8jQZE3bnaXk) 
 
 Zhou, H., **Zhang, X.**, & Liu, J. (2023). [*A practical method for the deformation of long‐stroke hydraulic manipulators in grasping‐handling tasks*](https://onlinelibrary.wiley.com/doi/full/10.1002/rob.22160). Journal of Field Robotics, 40(4), 862-878.
